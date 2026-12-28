@@ -1,5 +1,5 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
 #!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 exec >/tmp/silksong_launcher.log 2>&1
 echo "=== START $(date) ==="
 
