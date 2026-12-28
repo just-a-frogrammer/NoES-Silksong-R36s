@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 #!/bin/bash
 # This script simply runs the other one
 sudo systemd-run --unit="silksong-session-$(date +%s)" --collect \

@@ -30,7 +30,6 @@ The script stops:
 - `es-status-daemon.sh`
 - `fn_menu_watcher.sh`
 - `checkswitchforusbdac.sh`
-- `otg_rumble_keepalive.py`
 
 `battery_warning.py` is intentionally left running.
 
