@@ -34,7 +34,7 @@ The script stops:
 `battery_warning.py` is intentionally left running.
 
 Note: while the game is running, features handled by the stopped services
-(Wi-Fi monitoring, OTG rumble keepalive, Fn/menu watchers, etc.) will be inactive.
+(Wi-Fi monitoring, Fn/menu watchers, etc.) will be inactive.
 They are restored after you exit the game.
 
 ## Installation
